@@ -11,6 +11,7 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _February's Album_, by Hysterical Love Project
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _to accomplish many things_, by DJ Python
 - _Into the Boiling Darks_, by Rezzett
