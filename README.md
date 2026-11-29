@@ -11,6 +11,7 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _February's Album_, by Hysterical Love Project
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _to accomplish many things_, by DJ Python
@@ -18,7 +19,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Love's Arp_, by Dawuna
 - _you made me / skin on linen_, by PISS
 - _The Holy Bible Live_, by Manic Street Preachers
-- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 
 </details>
 
