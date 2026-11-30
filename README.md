@@ -12,13 +12,11 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <summary>Albums I've been listening to recently:</summary>
 
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
+- _Love's Arp_, by Dawuna
+- _Severn Flood Plain / Where You Run To_, by Jabu
 - _February's Album_, by Hysterical Love Project
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _to accomplish many things_, by DJ Python
-- _Into the Boiling Darks_, by Rezzett
-- _Love's Arp_, by Dawuna
-- _you made me / skin on linen_, by PISS
-- _The Holy Bible Live_, by Manic Street Preachers
 
 </details>
 
