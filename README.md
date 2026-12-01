@@ -11,34 +11,34 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
-- _to accomplish many things_, by DJ Python
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
-- _Love's Arp_, by Dawuna
-- _Severn Flood Plain / Where You Run To_, by Jabu
-- _February's Album_, by Hysterical Love Project
-- _III_, by Sara Udon, CS + Kreme, KAKUHAN
+- _Rote Zora. "Resistance is Possible." Interview, June 1984._, by PISS
+- _God's Country_, by Chat Pile
+- _Pugnello_, by Gilla Band
+- _you made me / skin on linen_, by PISS
+- _to accomplish many things_, by DJ Python
 
 </details>
 
 <details>
 <summary>Albums I've been digging in the past month, according to Spotify:</summary>
 
-- _Älvgång_, by Civilistjävel!
 - _you made me / skin on linen_, by PISS
+- _Älvgång_, by Civilistjävel!
 - _Birmingham City Council_, by Tony Bontana
 - _Snakes & Ladders_, by Armand Hammer, billy woods, E L U C I D
 - _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
 - _From The Toolkit Of Lovers_, by Loidis
-- _Muuntautuja_, by Oranssi Pazuzu
 - _Late Loop_, by Andy Stott
+- _Love's Arp_, by Dawuna
 - _you made me / skin on linen_, by PISS
 - _Into the Boiling Darks_, by Rezzett
-- _Love's Arp_, by Dawuna
+- _to accomplish many things_, by DJ Python
+- _Muuntautuja_, by Oranssi Pazuzu
 - _Jazz dreams_, by Fine
-- _Radical Frame_, by Actress
 - _Aquemini_, by Outkast
 - _Steep Stims II_, by Clark
-- _Yyyyyyyy_, by Picture
+- _February's Album_, by Hysterical Love Project
 
 </details>
 
