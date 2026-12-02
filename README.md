@@ -11,12 +11,12 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Saints in the Wethouse_, by Blackhaine
+- _February's Album_, by Hysterical Love Project
+- _Pugnello_, by Gilla Band
+- _God's Country_, by Chat Pile
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Rote Zora. "Resistance is Possible." Interview, June 1984._, by PISS
-- _God's Country_, by Chat Pile
-- _Pugnello_, by Gilla Band
-- _you made me / skin on linen_, by PISS
-- _to accomplish many things_, by DJ Python
 
 </details>
 
@@ -33,12 +33,12 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Love's Arp_, by Dawuna
 - _you made me / skin on linen_, by PISS
 - _Into the Boiling Darks_, by Rezzett
+- _February's Album_, by Hysterical Love Project
 - _to accomplish many things_, by DJ Python
 - _Muuntautuja_, by Oranssi Pazuzu
 - _Jazz dreams_, by Fine
+- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Aquemini_, by Outkast
-- _Steep Stims II_, by Clark
-- _February's Album_, by Hysterical Love Project
 
 </details>
 
