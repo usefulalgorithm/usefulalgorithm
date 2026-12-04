@@ -11,11 +11,13 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Saints in the Wethouse_, by Blackhaine
+- _URGH_, by Mandy, Indiana
+- _Diamond Eyes_, by Deftones
+- _February's Album_, by Hysterical Love Project
 - _God's Country_, by Chat Pile
 - _Pugnello_, by Gilla Band
-- _Saints in the Wethouse_, by Blackhaine
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
-- _American Dub Electronics_, by Various Artists
 
 </details>
 
@@ -26,8 +28,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Birmingham City Council_, by Tony Bontana
 - _Snakes & Ladders_, by Armand Hammer, billy woods, E L U C I D
 - _Älvgång_, by Civilistjävel!
-- _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
 - _February's Album_, by Hysterical Love Project
+- _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
 - _From The Toolkit Of Lovers_, by Loidis
 - _Love's Arp_, by Dawuna
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
@@ -35,9 +37,9 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Into the Boiling Darks_, by Rezzett
 - _to accomplish many things_, by DJ Python
 - _Late Loop_, by Andy Stott
+- _Saints in the Wethouse_, by Blackhaine
 - _American Dub Electronics_, by Various Artists
 - _Aquemini_, by Outkast
-- _Jazz dreams_, by Fine
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _Yyyyyyyy_, by Picture
 
