@@ -11,8 +11,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
-- _Cutting the Throat of God_, by Ulcerate
 - _Revocation (Deluxe Version)_, by Revocation
+- _Cutting the Throat of God_, by Ulcerate
 - _Descent Into Darkness_, by Wraith
 - _Artifice Dissolves_, by Dissimulator
 - _Diamond Eyes_, by Deftones
