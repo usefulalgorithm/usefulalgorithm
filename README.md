@@ -11,13 +11,15 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
-- _Saints in the Wethouse_, by Blackhaine
-- _URGH_, by Mandy, Indiana
+- _Cutting the Throat of God_, by Ulcerate
+- _Revocation (Deluxe Version)_, by Revocation
+- _Descent Into Darkness_, by Wraith
+- _Artifice Dissolves_, by Dissimulator
 - _Diamond Eyes_, by Deftones
+- _URGH_, by Mandy, Indiana
+- _American Dub Electronics_, by Various Artists
 - _February's Album_, by Hysterical Love Project
-- _God's Country_, by Chat Pile
-- _Pugnello_, by Gilla Band
-- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
+- _Saints in the Wethouse_, by Blackhaine
 
 </details>
 
@@ -27,21 +29,20 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _you made me / skin on linen_, by PISS
 - _Birmingham City Council_, by Tony Bontana
 - _Snakes & Ladders_, by Armand Hammer, billy woods, E L U C I D
-- _Älvgång_, by Civilistjävel!
 - _February's Album_, by Hysterical Love Project
 - _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
+- _Älvgång_, by Civilistjävel!
 - _From The Toolkit Of Lovers_, by Loidis
+- _American Dub Electronics_, by Various Artists
 - _Love's Arp_, by Dawuna
+- _to accomplish many things_, by DJ Python
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _you made me / skin on linen_, by PISS
 - _Into the Boiling Darks_, by Rezzett
-- _to accomplish many things_, by DJ Python
-- _Late Loop_, by Andy Stott
 - _Saints in the Wethouse_, by Blackhaine
-- _American Dub Electronics_, by Various Artists
+- _Late Loop_, by Andy Stott
 - _Aquemini_, by Outkast
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
-- _Yyyyyyyy_, by Picture
 
 </details>
 
