@@ -11,6 +11,7 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _February's Album_, by Hysterical Love Project
 - _Revocation (Deluxe Version)_, by Revocation
 - _Cutting the Throat of God_, by Ulcerate
 - _Descent Into Darkness_, by Wraith
@@ -18,7 +19,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Diamond Eyes_, by Deftones
 - _URGH_, by Mandy, Indiana
 - _American Dub Electronics_, by Various Artists
-- _February's Album_, by Hysterical Love Project
 - _Saints in the Wethouse_, by Blackhaine
 
 </details>
@@ -30,9 +30,9 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Birmingham City Council_, by Tony Bontana
 - _Snakes & Ladders_, by Armand Hammer, billy woods, E L U C I D
 - _February's Album_, by Hysterical Love Project
-- _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
 - _Älvgång_, by Civilistjävel!
 - _From The Toolkit Of Lovers_, by Loidis
+- _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
 - _American Dub Electronics_, by Various Artists
 - _Love's Arp_, by Dawuna
 - _to accomplish many things_, by DJ Python
@@ -41,8 +41,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Into the Boiling Darks_, by Rezzett
 - _Saints in the Wethouse_, by Blackhaine
 - _Late Loop_, by Andy Stott
-- _Aquemini_, by Outkast
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
+- _Yyyyyyyy_, by Picture
 
 </details>
 
