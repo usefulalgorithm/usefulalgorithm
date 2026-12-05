@@ -11,6 +11,7 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Saints in the Wethouse_, by Blackhaine
 - _February's Album_, by Hysterical Love Project
 - _Revocation (Deluxe Version)_, by Revocation
 - _Cutting the Throat of God_, by Ulcerate
@@ -19,7 +20,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Diamond Eyes_, by Deftones
 - _URGH_, by Mandy, Indiana
 - _American Dub Electronics_, by Various Artists
-- _Saints in the Wethouse_, by Blackhaine
 
 </details>
 
@@ -42,7 +42,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Saints in the Wethouse_, by Blackhaine
 - _Late Loop_, by Andy Stott
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
-- _Yyyyyyyy_, by Picture
 
 </details>
 
