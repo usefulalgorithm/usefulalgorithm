@@ -12,10 +12,10 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <summary>Albums I've been listening to recently:</summary>
 
 - _Saints in the Wethouse_, by Blackhaine
+- _Descent Into Darkness_, by Wraith
 - _February's Album_, by Hysterical Love Project
 - _Revocation (Deluxe Version)_, by Revocation
 - _Cutting the Throat of God_, by Ulcerate
-- _Descent Into Darkness_, by Wraith
 - _Artifice Dissolves_, by Dissimulator
 - _Diamond Eyes_, by Deftones
 - _URGH_, by Mandy, Indiana
@@ -31,15 +31,15 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Snakes & Ladders_, by Armand Hammer, billy woods, E L U C I D
 - _February's Album_, by Hysterical Love Project
 - _Älvgång_, by Civilistjävel!
-- _From The Toolkit Of Lovers_, by Loidis
-- _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
 - _American Dub Electronics_, by Various Artists
 - _Love's Arp_, by Dawuna
+- _Saints in the Wethouse_, by Blackhaine
 - _to accomplish many things_, by DJ Python
+- _From The Toolkit Of Lovers_, by Loidis
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _you made me / skin on linen_, by PISS
 - _Into the Boiling Darks_, by Rezzett
-- _Saints in the Wethouse_, by Blackhaine
+- _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
 - _Late Loop_, by Andy Stott
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 
