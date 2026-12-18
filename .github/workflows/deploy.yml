@@ -18,9 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: abatilo/actions-poetry@v3
-        with:
-          poetry-version: "1.8.5"
+      - run: python -m pip install "poetry==2.5.3"
       - run: poetry install
       - run: poetry run python scripts/generate_readme.py
         env:
