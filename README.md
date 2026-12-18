@@ -11,15 +11,12 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
-- _Saints in the Wethouse_, by Blackhaine
-- _Descent Into Darkness_, by Wraith
-- _February's Album_, by Hysterical Love Project
-- _Revocation (Deluxe Version)_, by Revocation
-- _Cutting the Throat of God_, by Ulcerate
-- _Artifice Dissolves_, by Dissimulator
-- _Diamond Eyes_, by Deftones
-- _URGH_, by Mandy, Indiana
-- _American Dub Electronics_, by Various Artists
+- _Burning Song_, by Kali Malone
+- _Memoria_, by Carmen Villain
+- _Sysivalo_, by Ø, Mika Vainio
+- _Quaristice_, by Autechre
+- _Luxor Necropolitics_, by Vatican Shadow
+- _Selected Ambient Works 85-92_, by Aphex Twin
 
 </details>
 
@@ -27,21 +24,16 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <summary>Albums I've been digging in the past month, according to Spotify:</summary>
 
 - _you made me / skin on linen_, by PISS
-- _Birmingham City Council_, by Tony Bontana
-- _Snakes & Ladders_, by Armand Hammer, billy woods, E L U C I D
 - _February's Album_, by Hysterical Love Project
-- _Älvgång_, by Civilistjävel!
+- _Saints in the Wethouse_, by Blackhaine
+- _III_, by Sara Udon, CS + Kreme, KAKUHAN
+- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
+- _Birmingham City Council_, by Tony Bontana
+- _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
+- _Memoria_, by Carmen Villain
 - _American Dub Electronics_, by Various Artists
 - _Love's Arp_, by Dawuna
-- _Saints in the Wethouse_, by Blackhaine
-- _to accomplish many things_, by DJ Python
-- _From The Toolkit Of Lovers_, by Loidis
-- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _you made me / skin on linen_, by PISS
-- _Into the Boiling Darks_, by Rezzett
-- _theukhasmorefoodbanksthanbranchesofmcdonalds.com_, by Matthew Herbert
-- _Late Loop_, by Andy Stott
-- _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 
 </details>
 
