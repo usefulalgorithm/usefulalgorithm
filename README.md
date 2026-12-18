@@ -11,12 +11,13 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _I.V._, by Loma Prieta
+- _A dead sinking story_, by envy
+- _黒斑の侵蝕_, by Heaven In Her Arms
 - _Burning Song_, by Kali Malone
 - _Memoria_, by Carmen Villain
 - _Sysivalo_, by Ø, Mika Vainio
 - _Quaristice_, by Autechre
-- _Luxor Necropolitics_, by Vatican Shadow
-- _Selected Ambient Works 85-92_, by Aphex Twin
 
 </details>
 
