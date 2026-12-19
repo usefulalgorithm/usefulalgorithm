@@ -11,12 +11,12 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Memoria_, by Carmen Villain
 - _Paraselene_, by Heaven In Her Arms
 - _I.V._, by Loma Prieta
 - _A dead sinking story_, by envy
 - _黒斑の侵蝕_, by Heaven In Her Arms
 - _Burning Song_, by Kali Malone
-- _Memoria_, by Carmen Villain
 - _Sysivalo_, by Ø, Mika Vainio
 - _Quaristice_, by Autechre
 
@@ -30,9 +30,9 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Saints in the Wethouse_, by Blackhaine
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
+- _Memoria_, by Carmen Villain
 - _Birmingham City Council_, by Tony Bontana
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
-- _Memoria_, by Carmen Villain
 - _American Dub Electronics_, by Various Artists
 - _Love's Arp_, by Dawuna
 - _you made me / skin on linen_, by PISS
