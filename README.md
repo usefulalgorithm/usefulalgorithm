@@ -11,6 +11,11 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Seven Point Star_, by Public Health
+- _Descent_, by Immolation
+- _Moon Pix_, by Cat Power
+- _Saints in the Wethouse_, by Blackhaine
+- _Morir Saltando_, by Hesse Kassel
 - _Memoria_, by Carmen Villain
 - _Paraselene_, by Heaven In Her Arms
 - _I.V._, by Loma Prieta
@@ -31,23 +36,24 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Memoria_, by Carmen Villain
-- _Birmingham City Council_, by Tony Bontana
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _American Dub Electronics_, by Various Artists
-- _Love's Arp_, by Dawuna
+- _Birmingham City Council_, by Tony Bontana
 - _you made me / skin on linen_, by PISS
+- _Love's Arp_, by Dawuna
 
 </details>
 
 ## 📚
 
-Just finished reading _Never Work: Essays against the Sale of Life_, by Freddie Baer, L. Susan Brown, and friends ([link](https://hardcover.app/books/never-work)). It's a good book.
+Just finished reading _I'm a Fan_, by Sheena Patel ([link](https://hardcover.app/books/im-a-fan)). It's OK I guess.
 
-Gotta finish 25 books before 2027-01-01. I've read 21 so far.
+Gotta finish 25 books before 2027-01-01. I've read 22 so far.
 
 <details>
 <summary>I'm currently reading these books (lower down = less likely I remember much about the content):</summary>
 
+- _Y/N_, by Esther Yi ([link](https://hardcover.app/books/y-n))
 - _Essays Two_, by Lydia Davis ([link](https://hardcover.app/books/essays-two))
 - _The Absence of Myth: Writings on Surrealism_, by Michael   Richardson, Georges Bataille ([link](https://hardcover.app/books/the-absence-of-myth-writings-on-surrealism))
 - _Genesis and Trace: Derrida Reading Husserl and Heidegger_, by Paola Marrati, Simon Sparks ([link](https://hardcover.app/books/genesis-and-trace))
