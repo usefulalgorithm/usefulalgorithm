@@ -11,10 +11,11 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Saints in the Wethouse_, by Blackhaine
 - _Seven Point Star_, by Public Health
 - _Descent_, by Immolation
+- _Don't You Want Me_, by Meshell Ndegeocello, Cat Power
 - _Moon Pix_, by Cat Power
-- _Saints in the Wethouse_, by Blackhaine
 - _Morir Saltando_, by Hesse Kassel
 - _Memoria_, by Carmen Villain
 - _Paraselene_, by Heaven In Her Arms
@@ -31,15 +32,15 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <summary>Albums I've been digging in the past month, according to Spotify:</summary>
 
 - _you made me / skin on linen_, by PISS
-- _February's Album_, by Hysterical Love Project
 - _Saints in the Wethouse_, by Blackhaine
+- _February's Album_, by Hysterical Love Project
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Memoria_, by Carmen Villain
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
-- _American Dub Electronics_, by Various Artists
 - _Birmingham City Council_, by Tony Bontana
 - _you made me / skin on linen_, by PISS
+- _American Dub Electronics_, by Various Artists
 - _Love's Arp_, by Dawuna
 
 </details>
