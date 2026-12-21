@@ -11,13 +11,10 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Pop Ambient 2002_, by Various Artists
+- _Burning Song_, by Kali Malone
 - _Saints in the Wethouse_, by Blackhaine
 - _Memoria_, by Carmen Villain
-- _Seven Point Star_, by Public Health
-- _Descent_, by Immolation
-- _Don't You Want Me_, by Meshell Ndegeocello, Cat Power
-- _Moon Pix_, by Cat Power
-- _Morir Saltando_, by Hesse Kassel
 
 </details>
 
