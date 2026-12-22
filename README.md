@@ -21,8 +21,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <summary>Albums I've been digging in the past month, according to Spotify:</summary>
 
 - _Saints in the Wethouse_, by Blackhaine
-- _you made me / skin on linen_, by PISS
 - _February's Album_, by Hysterical Love Project
+- _you made me / skin on linen_, by PISS
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Memoria_, by Carmen Villain
