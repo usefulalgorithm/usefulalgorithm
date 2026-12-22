@@ -14,7 +14,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Pop Ambient 2002_, by Various Artists
 - _Burning Song_, by Kali Malone
 - _Saints in the Wethouse_, by Blackhaine
-- _Memoria_, by Carmen Villain
 
 </details>
 
@@ -31,7 +30,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Birmingham City Council_, by Tony Bontana
 - _you made me / skin on linen_, by PISS
 - _American Dub Electronics_, by Various Artists
-- _Love's Arp_, by Dawuna
 
 </details>
 
