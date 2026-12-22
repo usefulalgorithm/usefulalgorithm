@@ -12,8 +12,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <summary>Albums I've been listening to recently:</summary>
 
 - _Pop Ambient 2002_, by Various Artists
-- _Burning Song_, by Kali Malone
 - _Saints in the Wethouse_, by Blackhaine
+- _Burning Song_, by Kali Malone
 
 </details>
 
@@ -28,8 +28,9 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Memoria_, by Carmen Villain
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _Birmingham City Council_, by Tony Bontana
-- _you made me / skin on linen_, by PISS
 - _American Dub Electronics_, by Various Artists
+- _you made me / skin on linen_, by PISS
+- _Pop Ambient 2002_, by Various Artists
 
 </details>
 
