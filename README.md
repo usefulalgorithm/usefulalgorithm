@@ -11,11 +11,12 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
-- _Burning Song_, by Kali Malone
+- _Everything Always Changes, For We’re Truly Here_, by 2K88, Lauren Duffus, Rainy Miller, Bianca Scout
+- _Pop Ambient 2003_, by Various Artists
 - _Pop Ambient 2002_, by Various Artists
+- _Burning Song_, by Kali Malone
 - _Double Fantasy_, by John Lennon, Yoko Ono
 - _Blueprint For A Sunrise_, by Yoko Ono
-- _Saints in the Wethouse_, by Blackhaine
 
 </details>
 
@@ -24,14 +25,13 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 
 - _Saints in the Wethouse_, by Blackhaine
 - _February's Album_, by Hysterical Love Project
-- _you made me / skin on linen_, by PISS
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
+- _you made me / skin on linen_, by PISS
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Memoria_, by Carmen Villain
-- _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _Pop Ambient 2002_, by Various Artists
+- _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _American Dub Electronics_, by Various Artists
-- _you made me / skin on linen_, by PISS
 - _Burning Song_, by Kali Malone
 
 </details>
