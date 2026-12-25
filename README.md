@@ -11,11 +11,11 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Pop Ambient 2002_, by Various Artists
 - _Outside Closer_, by Hood
 - _Everything Always Changes, For We’re Truly Here_, by 2K88, Lauren Duffus, Rainy Miller, Bianca Scout
 - _Memoria_, by Carmen Villain
 - _Pop Ambient 2003_, by Various Artists
-- _Pop Ambient 2002_, by Various Artists
 
 </details>
 
@@ -26,12 +26,14 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _February's Album_, by Hysterical Love Project
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _Memoria_, by Carmen Villain
-- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Pop Ambient 2002_, by Various Artists
+- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _American Dub Electronics_, by Various Artists
-- _you made me / skin on linen_, by PISS
 - _Burning Song_, by Kali Malone
+- _you made me / skin on linen_, by PISS
+- _Pugnello_, by Gilla Band
+- _God's Country_, by Chat Pile
 
 </details>
 
