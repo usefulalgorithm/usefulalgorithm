@@ -11,13 +11,15 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _URGH_, by Mandy, Indiana
+- _Memoria_, by Carmen Villain
+- _I Trust Pain_, by Richie Culver
 - _Paraselene_, by Heaven In Her Arms
 - _Who Loves The Sun_, by Chat Pile
 - _Burning Song_, by Kali Malone
 - _Saints in the Wethouse_, by Blackhaine
 - _Pop Ambient 2002_, by Various Artists
 - _Outside Closer_, by Hood
-- _Everything Always Changes, For We’re Truly Here_, by 2K88, Lauren Duffus, Rainy Miller, Bianca Scout
 
 </details>
 
@@ -33,8 +35,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _Burning Song_, by Kali Malone
 - _American Dub Electronics_, by Various Artists
+- _URGH_, by Mandy, Indiana
 - _Pugnello_, by Gilla Band
-- _God's Country_, by Chat Pile
 
 </details>
 
