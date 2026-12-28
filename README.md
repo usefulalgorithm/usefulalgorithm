@@ -11,6 +11,16 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Decay_, by Godflesh
+- _94diskont._, by Oval
+- _ii_, by Denzel Curry, Kenny Beats
+- _FLA Flow (feat. 454) [from GTAVI: The Album]_, by Denzel Curry, Grand Theft Auto VI
+- _Hive Mind (feat. Denzel Curry) [Live]_, by Knocked Loose
+- _忙忙忙ー忙・忙ー忙忙_, by ผ้าอ้อม99999
+- _Starship (Visualizer)_, by Dos Monos
+- _KIRA KIRA_, by Dos Monos
+- _Larderello_, by Dos Monos
+- _I Guess U Had To Be There_, by E L U C I D, Sebb Bash
 - _URGH_, by Mandy, Indiana
 - _Memoria_, by Carmen Villain
 - _I Trust Pain_, by Richie Culver
@@ -18,8 +28,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Who Loves The Sun_, by Chat Pile
 - _Burning Song_, by Kali Malone
 - _Saints in the Wethouse_, by Blackhaine
-- _Pop Ambient 2002_, by Various Artists
-- _Outside Closer_, by Hood
 
 </details>
 
