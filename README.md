@@ -11,6 +11,10 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Somewhere Good_, by Tara Clerkin Trio
+- _Jazz dreams_, by Fine
+- _No Ordinary Word_, by Curbside Lambsear
+- _Wendy Eisenberg_, by Wendy Eisenberg
 - _Full Serpent_, by Dialect
 - _Decay_, by Godflesh
 - _94diskont._, by Oval
@@ -21,13 +25,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Starship (Visualizer)_, by Dos Monos
 - _KIRA KIRA_, by Dos Monos
 - _Larderello_, by Dos Monos
-- _I Guess U Had To Be There_, by E L U C I D, Sebb Bash
-- _URGH_, by Mandy, Indiana
-- _Memoria_, by Carmen Villain
-- _I Trust Pain_, by Richie Culver
-- _Paraselene_, by Heaven In Her Arms
-- _Who Loves The Sun_, by Chat Pile
-- _Burning Song_, by Kali Malone
 
 </details>
 
@@ -41,11 +38,10 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Pop Ambient 2002_, by Various Artists
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Burning Song_, by Kali Malone
-- _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _American Dub Electronics_, by Various Artists
+- _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _URGH_, by Mandy, Indiana
-- _Pugnello_, by Gilla Band
-- _God's Country_, by Chat Pile
+- _Everything Always Changes, For We’re Truly Here_, by 2K88, Lauren Duffus, Rainy Miller, Bianca Scout
 
 </details>
 
