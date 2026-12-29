@@ -11,20 +11,14 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Wendy Eisenberg_, by Wendy Eisenberg
 - _Somewhere Good_, by Tara Clerkin Trio
 - _Jazz dreams_, by Fine
 - _No Ordinary Word_, by Curbside Lambsear
-- _Wendy Eisenberg_, by Wendy Eisenberg
 - _Full Serpent_, by Dialect
 - _Decay_, by Godflesh
 - _94diskont._, by Oval
 - _ii_, by Denzel Curry, Kenny Beats
-- _FLA Flow (feat. 454) [from GTAVI: The Album]_, by Denzel Curry, Grand Theft Auto VI
-- _Hive Mind (feat. Denzel Curry) [Live]_, by Knocked Loose
-- _忙忙忙ー忙・忙ー忙忙_, by ผ้าอ้อม99999
-- _Starship (Visualizer)_, by Dos Monos
-- _KIRA KIRA_, by Dos Monos
-- _Larderello_, by Dos Monos
 
 </details>
 
@@ -36,8 +30,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Memoria_, by Carmen Villain
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _Pop Ambient 2002_, by Various Artists
-- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Burning Song_, by Kali Malone
+- _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _American Dub Electronics_, by Various Artists
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _URGH_, by Mandy, Indiana
