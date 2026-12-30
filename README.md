@@ -11,6 +11,7 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Pop Ambient 2002_, by Various Artists
 - _Wendy Eisenberg_, by Wendy Eisenberg
 - _Somewhere Good_, by Tara Clerkin Trio
 - _Jazz dreams_, by Fine
@@ -23,9 +24,9 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 
 - _Saints in the Wethouse_, by Blackhaine
 - _Memoria_, by Carmen Villain
-- _February's Album_, by Hysterical Love Project
-- _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _Pop Ambient 2002_, by Various Artists
+- _III_, by Sara Udon, CS + Kreme, KAKUHAN
+- _February's Album_, by Hysterical Love Project
 - _Burning Song_, by Kali Malone
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _American Dub Electronics_, by Various Artists
