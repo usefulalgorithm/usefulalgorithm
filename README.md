@@ -15,7 +15,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Somewhere Good_, by Tara Clerkin Trio
 - _Jazz dreams_, by Fine
 - _No Ordinary Word_, by Curbside Lambsear
-- _Full Serpent_, by Dialect
 
 </details>
 
@@ -23,8 +22,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <summary>Albums I've been digging in the past month, according to Spotify:</summary>
 
 - _Saints in the Wethouse_, by Blackhaine
-- _February's Album_, by Hysterical Love Project
 - _Memoria_, by Carmen Villain
+- _February's Album_, by Hysterical Love Project
 - _III_, by Sara Udon, CS + Kreme, KAKUHAN
 - _Pop Ambient 2002_, by Various Artists
 - _Burning Song_, by Kali Malone
@@ -32,6 +31,7 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _American Dub Electronics_, by Various Artists
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _URGH_, by Mandy, Indiana
+- _Wendy Eisenberg_, by Wendy Eisenberg
 - _Everything Always Changes, For We’re Truly Here_, by 2K88, Lauren Duffus, Rainy Miller, Bianca Scout
 
 </details>
