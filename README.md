@@ -16,9 +16,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Jazz dreams_, by Fine
 - _No Ordinary Word_, by Curbside Lambsear
 - _Full Serpent_, by Dialect
-- _Decay_, by Godflesh
-- _94diskont._, by Oval
-- _ii_, by Denzel Curry, Kenny Beats
 
 </details>
 
