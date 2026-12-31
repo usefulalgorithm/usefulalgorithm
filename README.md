@@ -11,6 +11,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Laraaji_, by Armand Hammer, billy woods, E L U C I D, The Alchemist
+- _Necropalace_, by Worm
 - _Pop Ambient 2002_, by Various Artists
 - _Decay_, by Godflesh
 - _Memoria_, by Carmen Villain
