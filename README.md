@@ -14,8 +14,6 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _Pop Ambient 2002_, by Various Artists
 - _Wendy Eisenberg_, by Wendy Eisenberg
 - _Somewhere Good_, by Tara Clerkin Trio
-- _Jazz dreams_, by Fine
-- _No Ordinary Word_, by Curbside Lambsear
 
 </details>
 
@@ -34,6 +32,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _URGH_, by Mandy, Indiana
 - _Wendy Eisenberg_, by Wendy Eisenberg
 - _Everything Always Changes, For We’re Truly Here_, by 2K88, Lauren Duffus, Rainy Miller, Bianca Scout
+- _Seleya (2025 Edition)_, by Novisad
+- _Quaristice_, by Autechre
 
 </details>
 
