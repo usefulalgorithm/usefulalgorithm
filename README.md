@@ -11,6 +11,8 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 <details>
 <summary>Albums I've been listening to recently:</summary>
 
+- _Who Loves The Sun_, by Chat Pile
+- _ENGINE_, by Nivhek
 - _Wendy Eisenberg_, by Wendy Eisenberg
 - _Laraaji_, by Armand Hammer, billy woods, E L U C I D, The Alchemist
 - _Necropalace_, by Worm
@@ -30,12 +32,11 @@ I'm a software engineer from Taipei, Taiwan that mostly do backend & data relate
 - _February's Album_, by Hysterical Love Project
 - _Burning Song_, by Kali Malone
 - _Wendy Eisenberg_, by Wendy Eisenberg
-- _American Dub Electronics_, by Various Artists
 - _You Have Taught Me Everything That I Know_, by Cowardice, Cementation Anxiety
 - _Teachings Pt. I-IV_, by Cowardice, Cementation Anxiety
 - _Seleya (2025 Edition)_, by Novisad
 - _Everything Always Changes, For We’re Truly Here_, by 2K88, Lauren Duffus, Rainy Miller, Bianca Scout
-- _URGH_, by Mandy, Indiana
+- _Quaristice_, by Autechre
 
 </details>
 
